@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hello there, I'm Jeremy.
+
+Student developer interested in software tools, classical music, and systems. I enjoy building focused tools for problems I actually encounter.
+
+### Projects
+
+* **[music2bb](https://github.com/bagags/music2bb)** — Convert online playlists into Bilibili favourites with automated matching and review.
+* **[classical-catalogue-id-parser](https://github.com/bagags/classical-catalogue-id-parser)** — A dependency-free Go parser for classical composition catalogue references.
+* **[Charging Limiter](https://github.com/bagags/charging-limiter)** — A native macOS menu-bar utility for configurable battery charge limits on Apple Silicon.
+* **[OctaBit](https://github.com/bagags/octabit)** — A browser-based MIDI-to-8-bit WAV converter, built with Go and Vue. *(Archived OSS mirror.)*
 
 <!--
 **bagags/bagags** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
